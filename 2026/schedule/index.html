@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<title>Schedule - RubyKaigi 2026</title>
+<noscript>
+<meta content='0; url=./day1/' http-equiv='refresh'>
+</noscript>
+<script>
+  /**
+    * Returns the difference in days based on JST calendar dates.
+    *
+    * @param {Date | string | number} date
+    * @param {Date | string | number} baseDate
+    * @returns {number}
+    */
+  function getJstDayOffset(date, baseDate) {
+    const DAY_MS = 24 * 60 * 60 * 1000;
+    const JST_OFFSET_MS = 9 * 60 * 60 * 1000;
+  
+    const toJstDay = (value) => {
+      const d = new Date(value);
+      const jst = new Date(d.getTime() + JST_OFFSET_MS);
+  
+      return Date.UTC(
+        jst.getUTCFullYear(),
+        jst.getUTCMonth(),
+        jst.getUTCDate()
+      );
+    };
+  
+    return (toJstDay(date) - toJstDay(baseDate)) / DAY_MS;
+  }
+  
+  /**
+    * If today is April 22, 23, or 24, 2026 (JST),
+    * returns /2026/schedule/day1/ through /2026/schedule/day3/.
+    * Falls back to day1 if the date is outside that range.
+    *
+    * @param {Date | string | number} [date=new Date()]
+    * @returns {string}
+    */
+  function getSchedulePath(date = new Date()) {
+    const diff = getJstDayOffset(date, '2026-04-22T00:00:00+09:00');
+    const dayNumber = diff >= 0 && diff <= 2 ? diff + 1 : 1;
+  
+    return `/2026/schedule/day${dayNumber}/`;
+  }
+</script>
+
+<script>
+  window.location.replace(getSchedulePath());
+</script>
+</head>
+<body>
+<p>
+<a href='./day1/'>RubyKaigi Schedule Day1</a>
+</p>
+</body>
+</html>

@@ -1,0 +1,206 @@
+---
+apr22:
+  events:
+  - type: break
+    begin: '08:30'
+    end: '09:30'
+    name: Door Open
+  - type: keynote
+    begin: '09:30'
+    end: '10:30'
+    talks:
+      Large Hall: tagomoris
+  - type: talk
+    begin: '10:50'
+    end: '11:20'
+    talks:
+      Large Hall: hasumikin
+      Sub Arena: anmarchenko
+      Small Hall: jimlock
+  - type: talk
+    begin: '11:30'
+    end: '12:00'
+    talks:
+      Large Hall: ydah_
+      Sub Arena: TonsOfFun
+      Small Hall: tikkss
+  - type: break
+    begin: '12:00'
+    end: '13:30'
+    name: Lunch Break
+  - type: talk
+    begin: '13:30'
+    end: '14:00'
+    talks:
+      Large Hall: koic
+      Sub Arena: osyoyu
+      Small Hall: hadashiA
+  - type: talk
+    begin: '14:10'
+    end: '14:40'
+    talks:
+      Large Hall: luke-gruber
+      Sub Arena: yujiyokoo
+      Small Hall: kazuho
+  - type: talk
+    begin: '14:50'
+    end: '15:20'
+    talks:
+      Large Hall: spikeolaf
+      Sub Arena: asonas
+      Small Hall: kishima
+  - type: break
+    begin: '15:20'
+    end: '16:00'
+    name: Afternoon Break
+  - type: talk
+    begin: '16:00'
+    end: '16:30'
+    talks:
+      Large Hall: tekknolagi
+      Sub Arena: Bakaface
+      Small Hall: youchan
+  - type: talk
+    begin: '16:40'
+    end: '17:10'
+    talks:
+      Large Hall: tompng
+      Sub Arena: Edouard-chin
+      Small Hall: harukasan
+  - type: lt
+    begin: '17:20'
+    end: '18:20'
+    name: Lightning Talks
+apr23:
+  events:
+  - type: keynote
+    begin: '09:30'
+    end: '10:30'
+    talks:
+      Large Hall: headius
+  - type: talk
+    begin: '10:50'
+    end: '11:20'
+    talks:
+      Large Hall: ko1
+      Sub Arena: _dak2_
+      Small Hall: fd0
+  - type: talk
+    begin: '11:30'
+    end: '12:00'
+    talks:
+      Large Hall: peterzhu2118
+      Sub Arena: udzura
+      Small Hall: m_seki
+  - type: break
+    begin: '12:00'
+    end: '13:30'
+    name: Lunch Break
+  - type: talk
+    begin: '13:30'
+    end: '14:00'
+    talks:
+      Large Hall: palkan_tula
+      Sub Arena: ioquatix
+      Small Hall: nagachika
+  - type: talk
+    begin: '14:10'
+    end: '14:40'
+    talks:
+      Large Hall: tenderlove
+      Sub Arena: soutaro
+      Small Hall: ryosk7
+  - type: talk
+    begin: '14:50'
+    end: '15:20'
+    talks:
+      Large Hall: jeremyevans0
+      Sub Arena: khasinski
+      Small Hall: ledsun
+  - type: break
+    begin: '15:20'
+    end: '16:00'
+    name: Afternoon Break
+  - type: talk
+    begin: '16:00'
+    end: '16:30'
+    talks:
+      Large Hall: maciejmensfeld
+      Sub Arena: cfis
+      Small Hall: White_Green2525
+  - type: talk
+    begin: '16:40'
+    end: '17:10'
+    talks:
+      Large Hall: mametter
+      Sub Arena: jacob-shops
+      Small Hall: ohbarye
+  - type: talk
+    begin: '17:20'
+    end: '17:50'
+    talks:
+      Large Hall: _st0012
+      Sub Arena: s_isshiki1969
+      Small Hall: hachiblog
+apr24:
+  events:
+  - type: talk
+    begin: '09:20'
+    end: '10:30'
+    talks:
+      Large Hall: rubylangorg
+  - type: talk
+    begin: '10:50'
+    end: '11:20'
+    talks:
+      Large Hall: coe401_
+      Sub Arena: nateberkopec
+      Small Hall: kaz0505
+  - type: talk
+    begin: '11:30'
+    end: '12:00'
+    talks:
+      Large Hall: jhawthorn
+      Sub Arena: Envek
+      Small Hall: ktou
+  - type: break
+    begin: '12:00'
+    end: '13:30'
+    name: Lunch Break
+  - type: talk
+    begin: '13:30'
+    end: '14:00'
+    talks:
+      Large Hall: makenowjust
+      Sub Arena: KnuX
+      Small Hall: takaokouji
+  - type: talk
+    begin: '14:10'
+    end: '14:40'
+    talks:
+      Large Hall: hsbt
+      Sub Arena: marcoroth
+      Small Hall: yhara
+  - type: talk
+    begin: '14:50'
+    end: '15:20'
+    talks:
+      Large Hall: eregontp
+      Sub Arena: Morriar
+      Small Hall: Y_uuu
+  - type: break
+    begin: '15:20'
+    end: '16:00'
+    name: Afternoon Break
+  - type: talk
+    begin: '16:00'
+    end: '16:30'
+    talks:
+      Large Hall: k0kubun
+      Sub Arena: segiddins
+      Small Hall: riseshia
+  - type: keynote
+    begin: '16:40'
+    end: '17:40'
+    talks:
+      Large Hall: yukihiro_matz
