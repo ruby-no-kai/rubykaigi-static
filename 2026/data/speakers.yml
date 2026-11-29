@@ -1,0 +1,645 @@
+---
+keynotes:
+  tagomoris:
+    id: tagomoris
+    name: Satoshi Tagomori
+    bio: A Ruby committer, OSS developer, and a PdM at SAKURA internet.
+    github_id: tagomoris
+    twitter_id: tagomoris
+    gravatar_hash: 002525eada5741b7954ce22c1a066d32
+  headius:
+    id: headius
+    name: Charles Nutter
+    bio: Charles Oliver Nutter has been a JRuby developer for 20 years, now self-funding
+      its development through his startup Headius Enterprises. Charles wants to see
+      Ruby succeed everywhere that other languages succeed, and believes JRuby is
+      the best way to deploy Ruby for mobile devices, desktops, and enterprises.
+    github_id: headius
+    twitter_id: headius
+    gravatar_hash: f1d37642fdaa1662ff46e4c65731e9ab
+  yukihiro_matz:
+    id: yukihiro_matz
+    name: Yukihiro "Matz" Matsumoto
+    bio: The Creator of Ruby
+    github_id: matz
+    twitter_id: yukihiro_matz
+    gravatar_hash: 0ec4920185b657a03edf01fff96b4e9b
+speakers:
+  tenderlove:
+    id: tenderlove
+    name: Aaron Patterson
+    bio: Aaron is on the Ruby core team, the Rails core team, and the team that takes
+      care of his cat, Gorby puff.   Someday he will find the perfect safety gear
+      to wear while extreme programming.
+    github_id: tenderlove
+    twitter_id: tenderlove
+    gravatar_hash: f29327647a9cff5c69618bae420792ea
+  Bakaface:
+    id: Bakaface
+    name: Albert Pazderin
+    bio: Passionately building things with Ruby since 2015
+    github_id: Bakaface
+    twitter_id:
+    gravatar_hash: 79cc3ead2153cc6e20195587750a4e06
+  Morriar:
+    id: Morriar
+    name: Alexandre Terrasa
+    bio: Alexandre has a PhD in computer science and specializes in typing specifications
+      and implementations. He currently works as a Senior Staff Engineer on the Ruby
+      and Rails Infrastructure team at Shopify. He uses his expertise for the adoption
+      of better Ruby tooling and practices including Sorbet and gradual typing. He
+      previously worked as a core developer on the Nit language for which he implemented
+      parts of the compiler, libraries and tools.
+    github_id: Morriar
+    twitter_id:
+    gravatar_hash: 45235bde1575071487435f6b0c4e44d7
+  anmarchenko:
+    id: anmarchenko
+    name: Andrey Marchenko
+    bio: I am a Senior Developer at Datadog working on developer tooling for large-scale
+      Ruby applications. I have spent the last few years building test optimization
+      tools that make CI faster and more reliable for hundreds of real world Ruby
+      applications. I am the author of open source **datadog-ci** gem that includes
+      the most performant and widely used Test Impact Analysis engine for selective
+      test running.
+    github_id: anmarchenko
+    twitter_id:
+    gravatar_hash: 0b72720892b550afb4970444079d18bc
+  Envek:
+    id: Envek
+    name: Andrey Nᴏᴠɪᴋᴏᴠ
+    bio: |-
+      Backend Engineer at Evil Martians
+
+      Software developer with a passion for building and deploying solid Ruby applications that, you know, actually work in production.
+
+      I love to use and build open source software: have authored multiple Ruby gems, tutorials and examples, a contributor to various libraries and tools, and a speaker and habitue of Ruby conferences.
+
+      I currently live in Osaka, Japan with my family and enjoy driving all over Japan.
+    github_id: Envek
+    twitter_id: Envek
+    gravatar_hash: d0e95abdd0aed671ebd0920c16d393d4
+  eregontp:
+    id: eregontp
+    name: Benoit Daloze
+    bio: Benoit Daloze is the TruffleRuby lead and wrote a PhD thesis about making
+      Ruby parallel and fast. He has contributed to many Ruby implementations, including
+      CRuby, TruffleRuby, JRuby and Rubinius. He is the maintainer of ruby/setup-ruby
+      and ruby/spec.
+    github_id: eregon
+    twitter_id: eregontp
+    gravatar_hash: 0ea7f61aec8fee539be0cf39b7bab77c
+  cfis:
+    id: cfis
+    name: Charlie Savage
+    bio: Charlie Savage is a software architect and long-time Ruby developer with
+      over 20 years of experience. He is the primary maintainer of the Rice Ruby C++
+      binding library and ruby-prof profiler and a contributor to CMake and ffi-clang.
+      He is Chief Architect at Privateer, building large-scale geospatial and computer-vision
+      systems, and previously founded Zerista which was built on Ruby on Rails.
+    github_id: cfis
+    twitter_id:
+    gravatar_hash: ff880f3622a3ecd57d5e8d8721e4ef35
+  khasinski:
+    id: khasinski
+    name: Chris Hasiński
+    bio: A developer with fifteen years of experience, mostly interested in Ruby applications
+      performance and machine learning.
+    github_id: khasinski
+    twitter_id: khasinski
+    gravatar_hash: 97c93ef06b6379ed0f6602f4b8385fb9
+  rubylangorg:
+    id: rubylangorg
+    name: CRuby Committers
+    bio: ''
+    github_id:
+    twitter_id: rubylangorg
+    gravatar_hash: ce6d997265cefede13ee7e7e2a2cf9b2
+  _dak2_:
+    id: _dak2_
+    name: Daichi Kamiyama
+    bio: |-
+      I currently work at Timee Inc. in Japan as a product engineer using Ruby.
+      I'm interested in types, architecture, and parsers.
+    github_id: dak2
+    twitter_id: _dak2_
+    gravatar_hash: 3fd7eaaf399d441ba6a6b63803cc0fe2
+  osyoyu:
+    id: osyoyu
+    name: Daisuke Aritomo
+    bio: Programmer interested in improving performance. Author of the [Pf2](https://github.com/osyoyu/pf2)
+      profiler.
+    github_id: osyoyu
+    twitter_id: osyoyu
+    gravatar_hash: b027af25b08668e27090bb564741c1dd
+  fd0:
+    id: fd0
+    name: Daisuke Fujimura
+    bio: |-
+      Maintainer of the Ruby binary package on Cygwin, working on it in his spare time.
+      Interested in software packaging, build systems, and platform engineering.
+    github_id: fd00
+    twitter_id: fd0
+    gravatar_hash: b182ee2fb0ae91362f86cefaebff1368
+  Edouard-chin:
+    id: Edouard-chin
+    name: Edouard Chin
+    bio: Edouard is a Staff Production engineer in the Ruby and Rails infra team at
+      Shopify. He's an avid open-source contributor and is interested in developer
+      tooling and developer productivity.
+    github_id: Edouard-chin
+    twitter_id:
+    gravatar_hash: a478cd8745e3f45919cb5835b321dc6b
+  hadashiA:
+    id: hadashiA
+    name: hadashiA
+    bio: I'm a game developer and software engineer with experience in large-scale,
+      performance-critical application development across web and game industries.
+      In recent years, I've been actively developing open-source libraries for C#
+      and Unity.
+    github_id: hadashiA
+    twitter_id: hadashiA
+    gravatar_hash: 2f91c641d4f440c261fcc8bfff163102
+  hachiblog:
+    id: hachiblog
+    name: Hayao Kimura
+    bio: Co-Founder of [Kyobashi.rb](https://kyobashirb.connpass.com/). Organizer
+      of Kaigi on Rails. A Software engineer at freee K.K.
+    github_id: hayaokimura
+    twitter_id: hachiblog
+    gravatar_hash: c9c3a6acd907b66995c09a3f56a7985d
+  hsbt:
+    id: hsbt
+    name: Hiroshi SHIBATA
+    bio: "OSS programmer, Ruby committer, maintainer of many OSS such as ruby, rubygems,
+      bundler, rake, rbenv, ruby-build, psych, and administrator of ruby-lang.org.
+      He maintains the infrastructure that supports the development of the Ruby programming
+      language. \nHe is working in public relations of technology for ANDPAD Inc.
+      and full time OSS developer for the Ruby programming language."
+    github_id: hsbt
+    twitter_id: hsbt
+    gravatar_hash: eabad423977cfc6873b8f5df62b848a6
+  makenowjust:
+    id: makenowjust
+    name: Hiroya Fujinami
+    bio: |-
+      Ph.D. student at SOKENDAI (NII, National Institute of Informatics). Researcher for information security and formal language. Ruby committer.
+      I am the author of Regexp optimization to prevent ReDoS in Ruby 3.2.0.
+    github_id: makenowjust
+    twitter_id:
+    gravatar_hash: db1b7e3c6fe6f6a0e9752b2c19bf5473
+  hasumikin:
+    id: hasumikin
+    name: Hitoshi HASUMI
+    bio: |-
+      Creator of PicoRuby and PicoRuby.wasm.
+      Committer of mruby and mruby/c.
+    github_id: hasumikin
+    twitter_id: hasumikin
+    gravatar_hash: d62b18efd2549587e712cebf6403861a
+  KnuX:
+    id: KnuX
+    name: Ivo Anjo
+    bio: |-
+      I love to work on Ruby performance and low-level details and that's how I ended up at Datadog where I'm building the production open-source Ruby profiler inside the `datadog` gem. This gem extensively uses Ruby C APIs so I get to spend a lot of time staring at them.
+
+      I believe in bringing profiling (and observability in general!) to everyone: these kinds of tools should be easy to use and understandable by all Rubyists, and I'm working hard on delivering this vision ;)
+    github_id: ivoanjo
+    twitter_id: KnuX
+    gravatar_hash: 5dc208dd24c298889640fb4d1f6e431c
+  jacob-shops:
+    id: jacob-shops
+    name: Jacob Denbeaux
+    bio: |-
+      Jacob joined the Ruby Infrastructure team at Shopify in 2025. They work on ZJIT and anything involving lattices or binaries.
+      They enjoy running, snow sports, and electromagnetic fault injection. Jacob is based in Vermont.
+    github_id: jacob-shops
+    twitter_id:
+    gravatar_hash: 5a5f4ea691554d4252df3f7e5ed17aa9
+  jeremyevans0:
+    id: jeremyevans0
+    name: Jeremy Evans
+    bio: Jeremy Evans is a Ruby committer. He the lead developer of the Sequel database
+      library, the Roda web toolkit, the Rodauth authentication framework, and many
+      other Ruby libraries. He is the author of "Polished Ruby Programming". He is
+      the maintainer of Ruby ports for the OpenBSD operating system. He is a Principal
+      Software Engineer at Ubicloud.
+    github_id: jeremyevans
+    twitter_id: jeremyevans0
+    gravatar_hash: f183bcc4176b308c9edabe79299e448f
+  jhawthorn:
+    id: jhawthorn
+    name: John Hawthorn
+    bio: John is a Ruby Commiter, a Rails Core member, and a Senior Staff Software
+      Engineer at Shopify. He’s based in Victoria, Canada.
+    github_id: jhawthorn
+    twitter_id: jhawthorn
+    gravatar_hash: 355cd35cc4e716547c8bf3c6b507a1ca
+  whatisinternet:
+    id: whatisinternet
+    name: Josh Teeter
+    bio: ''
+    github_id: whatisinternet
+    twitter_id:
+    gravatar_hash: 14590577295d1253c92aa4cf47b2685d
+  TonsOfFun:
+    id: TonsOfFun
+    name: Justin Bowen
+    bio: Rubyist and AI Researcher with over a decade of experience focused on high-concurrency
+      systems and GPU accelerated computing in Ruby. Pushing for AI tooling in Ruby
+      to compete with Python. I am the creator of Active Agent, Solid Agent and now
+      ragents, a Ractor-native framework for autonomous AI agents. My work focuses
+      on bridging the gap between Ruby's VM internals and the practical demands of
+      modern AI inference and orchestration, specifically regarding memory locality
+      and parallel execution.
+    github_id: TonsOfFun
+    twitter_id:
+    gravatar_hash: 8d4cdbaaac5f41c3f64585553787fdfa
+  kishima:
+    id: kishima
+    name: Katsuhiko Kageyama
+    bio: |-
+      I am an embedded software engineer and engineering manager at aptpod, Inc.
+      Outside of my day job, I have been working on personal mruby-related projects for many years.
+      Recently, my focus has been on PicoRuby and their practical applications.
+    github_id: kishima
+    twitter_id: kishima
+    gravatar_hash: 30b735d887bdd9c0b0b9ff466ba887d0
+  kaz0505:
+    id: kaz0505
+    name: Kazuaki Tanaka
+    bio: |-
+      Core developer of mruby and mruby/c
+      Associate Professor, Kyushu Institute of Technology
+      Embedded Systems and IoT Researcher
+      In particular, I am actively involved in industrial applications of mruby/c.
+    github_id: kaz0505
+    twitter_id:
+    gravatar_hash: b6f5a25bc0ede34d85d3574b65fe70b9
+  kazuho:
+    id: kazuho
+    name: Kazuho Oku
+    bio: As a Senior Principal OSS Developer at Fastly, Kazuho Oku is the lead developer
+      of H2O, an open-source HTTP server used by Fastly. His work includes HTTP/1.1,
+      HTTP/2, HTTP/3, QUIC, TLS, and related technologies. He is also active in Internet
+      standardization and is a co-author of RFCs including HTTP 103 Early Hints, Extensible
+      Priorities, and TLS Encrypted Client Hello.
+    github_id:
+    twitter_id: kazuho
+    gravatar_hash: fa21138b8e3e53b10e9e6c74644477fd
+  koic:
+    id: koic
+    name: Koichi ITO
+    bio: Koichi Ito is a member of the RuboCop core team, the MCP (Model Context Protocol)
+      steering group, and an open source software maintainer. He is a long-time practitioner
+      of Ruby and Rails application development with eXtreme Programming. He is also
+      an Engineering Manager and Distinguished Engineer at ESM, Inc.
+    github_id: koic
+    twitter_id: koic
+    gravatar_hash: 023b04c98f39cc041293d780352432ff
+  ko1:
+    id: ko1
+    name: Koichi Sasada
+    bio: Koichi Sasada is a programmer, mainly developing Ruby interpreter (CRuby/MRI).
+      He received Ph.D (Information Science and Technology) from the University of
+      Tokyo, 2007. He is currently developing a Ruby interpreter at STORES, Inc (2023-).
+      He is also a director of Ruby Association.
+    github_id: ko1
+    twitter_id:
+    gravatar_hash: 990397e8b38d6f5f4ae8ff343e8b883a
+  takaokouji:
+    id: takaokouji
+    name: Kouji Takao
+    bio: A software engineer at NaCl Ltd., developing enterprise systems with Ruby
+      for over 20 years. I also dedicate my weekends to teaching K-12 students. My
+      project, Smalruby, is widely used in junior high schools and featured in textbooks,
+      bridging the gap between visual blocks and Ruby code.
+    github_id: takaokouji
+    twitter_id:
+    gravatar_hash: 27d6abf0da4a77876e00fa4a0475526a
+  luke-gruber:
+    id: luke-gruber
+    name: Luke Gruber
+    bio: Luke is a Ruby core committer interested in concurrency and parallelism in
+      Ruby's VM. He has an interest in improving Ractors as well as improving Ruby's
+      VM for non-Ractor workloads. He works at Shopify.
+    github_id: luke-gruber
+    twitter_id:
+    gravatar_hash: 427a784b02e6ebfa41b33a3977b0c8aa
+  maciejmensfeld:
+    id: maciejmensfeld
+    name: Maciej Mensfeld
+    bio: |-
+      I'm Maciej Mensfeld, a Software Architect with 17+ years of Ruby experience. I'm the creator of the Karafka framework, maintainer of Shoryuken, and a member of the RubyGems security team.
+
+      I've spent over 10 years building message processing systems in Ruby.
+
+      When I'm not building processing frameworks or maintaining OSS, I co-organize the Kraków Ruby Users Group.
+    github_id: mensfeld
+    twitter_id: maciejmensfeld
+    gravatar_hash: c571205817eabfe7ae22de3b74ffe900
+  macournoyer:
+    id: macournoyer
+    name: 'Marc-André Cournoyer '
+    bio: ''
+    github_id: macournoyer
+    twitter_id:
+    gravatar_hash: 0d949b795e64e062c4c001c6f5a6f3f3
+  marcoroth:
+    id: marcoroth
+    name: Marco Roth
+    bio: Marco is a passionate full-stack developer and a dedicated open-source contributor.
+      He is the creator of Herb, an HTML-aware ERB parser and tooling foundation,
+      and ReActionView, an experimental initiative exploring structured and reactive
+      view rendering in Ruby. He has open-sourced, maintained, and contributed to
+      numerous libraries in the Ruby ecosystem and was awarded the Rails Luminary
+      Award in 2025.
+    github_id: marcoroth
+    twitter_id:
+    gravatar_hash: 181f6cd1105b6202785fbdb147fe874a
+  ohbarye:
+    id: ohbarye
+    name: Masato Ohba
+    bio: Rubyist working on a banking system and a card payment system at SmartBank,
+      Inc.
+    github_id: ohbarye
+    twitter_id: ohbarye
+    gravatar_hash: 0ed400174f90a4bcee05f3455597932f
+  m_seki:
+    id: m_seki
+    name: Masatoshi SEKI
+    bio: Masatoshi Seki is a Ruby committer and the author of several Ruby standard
+      libraries including dRuby, ERB, and Rinda. He’s an expert in object-oriented
+      programming, distributed systems, and eXtreme programming. He has been speaking
+      at RubyKaigi every year since 2006 when the Kaigi first started. He has been
+      a speaker at RubyKaigi every year since its first event in 2006 through 2024.
+      Founder of ninja-testing.com.
+    github_id: seki
+    twitter_id: m_seki
+    gravatar_hash: 40f4d1f2e77078955bd01e9fb4a503ba
+  tekknolagi:
+    id: tekknolagi
+    name: Max Bernstein
+    bio: Max learned Ruby back when it was at version 1.9 and he is now in his second
+      era of writing Ruby code. He leads the ZJIT team at Shopify. He loves reading
+      about and writing about compilers. When he is not doing that, he is teaching,
+      baking, cooking, riding his bike, and climbing.
+    github_id: tekknolagi
+    twitter_id:
+    gravatar_hash: 950c41bd923d6335fb42750d87ae145b
+  coe401_:
+    id: coe401_
+    name: Misaki Shioi
+    bio: Rails application developer. Rubyist, Ruby committer. Member of Asakusa.rb
+    github_id: shioimm
+    twitter_id: coe401_
+    gravatar_hash: 5b3338b3676d4f7091a575e584f3a4f4
+  s_isshiki1969:
+    id: s_isshiki1969
+    name: monochrome (Soichiro Isshiki)
+    bio: A hobbyist, loves Ruby and Rust.
+    github_id: sisshiki1969
+    twitter_id: s_isshiki1969
+    gravatar_hash: aea43fe34799c7ae03e9793919e39c65
+  nagachika:
+    id: nagachika
+    name: nagachika
+    bio: |-
+      CRuby committer. CRuby stable branch maintainer.
+      Sound Programmer wannabe
+    github_id: nagachika
+    twitter_id: nagachika
+    gravatar_hash: 250aeda838f8596050901d8f7db3ef31
+  nateberkopec:
+    id: nateberkopec
+    name: Nate Berkopec
+    bio: "Nate is the owner of Speedshop, a Ruby on Rails performance consultancy,
+      and the author of The Complete Guide to Rails Performance. Nate has taught Ruby
+      and Rails performance skills in workshops all over the world, and is a contributor
+      to several open source projects, such as Ruby on Rails, Puma and Sentry.\L His
+      favorite Japanese musical artists are 山下 達郎, 角松 敏生 and カシオペア."
+    github_id: nateberkopec
+    twitter_id: nateberkopec
+    gravatar_hash: 360db81fc4d83de5f6b6a13a398d4cb3
+  jimlock:
+    id: jimlock
+    name: ODA Hirohito
+    bio: A programmer, Ruby Hacker wannabe.
+    github_id: jinroq
+    twitter_id: jimlock
+    gravatar_hash: 72e4a8bf47620de5381ff20f3deda977
+  peterzhu2118:
+    id: peterzhu2118
+    name: Peter Zhu
+    bio: Peter is a Ruby core committer and Staff Engineer at Figma. He works on improving
+      the performance of Ruby and is currently working on Modular GC and the MMTk
+      integration. He is the co-author of the Variable Width Allocation feature in
+      Ruby, which improves Ruby's performance by optimizing the memory layout. He
+      is also the author of ruby_memcheck, a gem used to find memory leaks in native
+      gems and it has found memory leaks in popular gems such as Nokogiri, protobuf,
+      gRPC, and liquid-c.
+    github_id: peterzhu2118
+    twitter_id: peterzhu2118
+    gravatar_hash: 11b6d3359ac8e679edd1319f5173c8ea
+  ryosk7:
+    id: ryosk7
+    name: Ryosuke Uchida
+    bio: |-
+      Ryosuke is a software engineer who works as a freelancer.
+      He is personally developing IoT and has great interest in the future brought by IoT.
+      He is also an organizer of Roppongi.rb, a regional .rb for Rubyists.
+    github_id: ryosk7
+    twitter_id: ryosk7
+    gravatar_hash: 1ebed78c0c87d05afd71cac15f36e6be
+  segiddins:
+    id: segiddins
+    name: Samuel Giddins
+    bio: Samuel is a Security Engineer at Persona, working on securing people's identities
+      online. By night, he works to optimize Persona's rails monolith. Samuel has
+      been working on Ruby tooling for the past decade, and has shipped hundreds of
+      bugs across RubyGems & Bundler.
+    github_id: segiddins
+    twitter_id:
+    gravatar_hash: 4d6be90af74894fd132fb06dacec04d7
+  ioquatix:
+    id: ioquatix
+    name: Samuel Williams
+    bio: Samuel Williams is the author of Falcon and Async, and a core contributor
+      to Ruby’s concurrency ecosystem. He works on making Ruby fast and scalable in
+      production, and maintains several open-source libraries.
+    github_id: ioquatix
+    twitter_id: ioquatix
+    gravatar_hash: 1373435a1059a97614969ab154c5b224
+  riseshia:
+    id: riseshia
+    name: Sangyong Sim
+    bio: Software engineer at STORES Inc.
+    github_id: riseshia
+    twitter_id: riseshia
+    gravatar_hash: 0f54aa7d6df3dbcbde91a02d0e2f75d5
+  ledsun:
+    id: ledsun
+    name: Shigeru Nakajima
+    bio: I am a software engineer at Luxiar Inc. and my hobby is to run Ruby in browser.
+      at Ruby Kaigi 2023, 2024 and 2025, I talked about Ruby in browser using ruby.wasm.
+      Now I am interested in calling Ruby libraries from JavaScript.
+    github_id: ledsun
+    twitter_id: ledsun
+    gravatar_hash: 4f8c3a1aedaf9aafd6c74ab077d9ad18
+  White_Green2525:
+    id: White_Green2525
+    name: Shintaro Otsuka
+    bio: Software Engineer at STORES, Inc. Programming language implementation enthusiast.
+    github_id: White-Green
+    twitter_id: White_Green2525
+    gravatar_hash: ddecbf99faa27ea6257856734fa6f9b8
+  harukasan:
+    id: harukasan
+    name: Shunsuke Michii
+    bio: Rubyist and maker who enjoys building electronic projects. Also the CTO of
+      pixiv Inc.
+    github_id: harukasan
+    twitter_id: harukasan
+    gravatar_hash: 6b6742c46c6a73fef2179b420bc66e05
+  soutaro:
+    id: soutaro
+    name: Soutaro Matsumoto
+    bio: Soutaro is a Ruby core committer who leads the development of RBS and develops
+      Steep – a static type checker built on top of RBS. He works at Shopify as a
+      Senior Engineer on the Ruby DX team.
+    github_id: soutaro
+    twitter_id: soutaro
+    gravatar_hash: 1fab9d01b25e99522f3dfd01e3d4cb51
+  _st0012:
+    id: _st0012
+    name: Stan Lo
+    bio: Stan is a Ruby committer and maintains Ruby toolings like IRB, Reline, and
+      RDoc. He is a member of Shopify's Ruby Developer Experience Team.
+    github_id: st0012
+    twitter_id: _st0012
+    gravatar_hash: 90eb4343c490d4fe855eec64e1b1eaa3
+  ktou:
+    id: ktou
+    name: Sutou Kouhei
+    bio: He is a free software programmer and the president of ClearCode Inc. He is
+      also the namer of ClearCode Inc. The origin of the company name is "clear code".
+      We will be programmers that code clear code as our company name suggests. He
+      is interested in how to tell other programmers about how he codes clear code.
+    github_id: kou
+    twitter_id: ktou
+    gravatar_hash: 2d9386b1504e581be390af978e05a8b9
+  k0kubun:
+    id: k0kubun
+    name: Takashi Kokubun
+    bio: Takashi Kokubun is a Ruby committer and a member of Shopify's Ruby Infrastructure
+      team. He's currently working on ZJIT, the next generation of YJIT. He has been
+      working on JIT compilers for Ruby since 2017.
+    github_id: k0kubun
+    twitter_id: k0kubun
+    gravatar_hash: '08d5432a5bc31e6d9edec87b94cb1db1'
+  tompng:
+    id: tompng
+    name: tomoya ishida
+    bio: |-
+      TRICK 2022 Gold Medalist.
+      Ruby committer.
+      Maintaining of IRB, Reline, ReplTypeCompletor, RDoc, BigDecimal.
+      CTO at codeTakt Inc.
+    github_id: tompng
+    twitter_id: tompng
+    gravatar_hash: 3a60115afa8e6d2a8415e4ec0594cfdc
+  tikkss:
+    id: tikkss
+    name: Tsutomu Katsube
+    bio: He is a member of the test-unit team and [Red Data Tools - Data processing
+      with Ruby!](https://red-data-tools.github.io/).
+    github_id: tikkss
+    twitter_id:
+    gravatar_hash: 453897ead672f8e8fc03536bea57d7b6
+  udzura:
+    id: udzura
+    name: Uchio KONDO
+    bio: Rubyist, Rustacean wannabe, and system programming novice, based in Fukuoka,
+      Japan. Product engineer at SmartHR, Inc. Author of "mruby system programming,"
+      co-translator of the Japanese edition of "Learning eBPF," organizer of Fukuoka.rb,
+      RubyKaigi speaker since 2016, RubyKaigi local organizer in 2019 at Fukuoka.
+    github_id: udzura
+    twitter_id: udzura
+    gravatar_hash: 2cf373725ded741824c50fd571eda6e1
+  palkan_tula:
+    id: palkan_tula
+    name: Vladimir Dementyev
+    bio: Vladimir is a mathematician who found his happiness in programming Ruby and
+      Erlang, contributing to open source and being an Evil Martian. Author of AnyCable,
+      TestProf and many yet unknown ukulele melodies.
+    github_id: palkan
+    twitter_id: palkan_tula
+    gravatar_hash: 52cc8a838bf44a589d2572833b2dd1b9
+  youchan:
+    id: youchan
+    name: Yoh Osaki
+    bio: |-
+      Author of Gibier which is presentation tool written by Ruby.
+      Member of Asakusa.rb, Chidoriashi.rb
+    github_id: youchan
+    twitter_id: youchan
+    gravatar_hash: b54abc5e7463fe6470c379e97e3f2477
+  ydah_:
+    id: ydah_
+    name: Yudai Takada
+    bio: Ruby committer. A committer of [Lrama](https://github.com/ruby/lrama) LALR
+      parser generator. Co-Founder of [Kyobashi.rb](https://kyobashirb.connpass.com/).
+    github_id: ydah
+    twitter_id: ydah_
+    gravatar_hash: 9de693b82eb0750d11d715cc9a447965
+  Y_uuu:
+    id: Y_uuu
+    name: Yuhei Okazaki
+    bio: |-
+      IoT Engineer at Fusic Co., Ltd. , Fjord Boot Camp Mentor, living in Fukuoka, Japan. RubyKaigi 2019 Local Organizer.
+      My hobby is playing with ESP32.
+    github_id: yuuu
+    twitter_id: Y_uuu
+    gravatar_hash: 9ec05c5a1b9b0ce9cd53ec3a63838b9a
+  spikeolaf:
+    id: spikeolaf
+    name: Yuichiro Kaneko
+    bio: The author of [Lrama](https://github.com/ruby/lrama) LALR parser generator.
+      Ruby committer.
+    github_id: yui-knk
+    twitter_id: spikeolaf
+    gravatar_hash: b3ba3ccedfbf4d605f00bafd1a732529
+  yujiyokoo:
+    id: yujiyokoo
+    name: Yuji Yokoo
+    bio: Yuji is a software developer based in Tokyo, Japan. He was born and raised
+      in Tokyo, spent over 2 decades in Adelaide, Australia, and has recently migrated
+      back to Japan. He used to be a Windows desktop application developer until he
+      discovered Ruby.
+    github_id: yujiyokoo
+    twitter_id: yujiyokoo
+    gravatar_hash: b87628a711b78598dcd409da186cd633
+  mametter:
+    id: mametter
+    name: Yusuke Endoh
+    bio: '''A full-time MRI committer at STORES, Inc.  He has been interested in testing,
+      analyzing, abusing of Ruby.  He is an advocate of "transcendental programming"
+      that creates a useless program like this bio. (`_`)''.yield_self{|s|eval(t=%q(puts"''#{s.sub(?\_,?\_+?\_)}''.yield_self{|s|eval(t=%q(#{t}))}"))}'
+    github_id: mame
+    twitter_id: mametter
+    gravatar_hash: e73159002200b33d51b7a6a312f2440e
+  yhara:
+    id: yhara
+    name: Yutaka HARA
+    bio: Rubyist since 2000 (Ruby 1.4.6). Works for Network Applied Communication
+      Laboratory. Is not a Ruby committer.
+    github_id: yhara
+    twitter_id: yhara
+    gravatar_hash: 26e1ba9a02729b2d6013604135221aae
+  asonas:
+    id: asonas
+    name: Yuya Fujiwara
+    bio: I am Software engineer.
+    github_id: asonas
+    twitter_id: asonas
+    gravatar_hash: 1ac0db1ea05c74a21a07549c285b0b0d
