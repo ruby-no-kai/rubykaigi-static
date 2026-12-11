@@ -1093,6 +1093,9 @@ Y_uuu:
     As a result, PicoRuby can now communicate with cloud services such as AWS IoT Core using the publish/subscribe model, making it ready for real-world IoT systems.
   speakers:
   - id: Y_uuu
+  materials:
+  - title: Slides
+    url: https://speakerdeck.com/yuuu/picoruby-for-iot-connecting-to-the-cloud-with-mqtt
   video:
     youtube_id: 9oBV3arkYPE
 k0kubun:
